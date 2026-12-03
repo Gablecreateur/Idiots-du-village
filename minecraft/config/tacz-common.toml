@@ -37,7 +37,7 @@
 	# Default: 192
 	# Range: > 0
 	ExplosiveAmmoVisibleDistance = 192
-	#Blocks that bullets can pass through. Accepts block IDs and tags prefixed with #, e.g. minecraft:glass or #forge:glass.
+	#Blocks that bullets can pass through. Accepts block IDs and tags prefixed with #, e.g. minecraft:glass or #c:glass_blocks.
 	PassThroughBlocks = []
 	#Allow bullets to destroy blocks listed in DestroyBlocks without drops. The name is retained for compatibility; the list is not limited to glass.
 	DestroyGlass = true
@@ -50,8 +50,8 @@
 	# Default: 2.0
 	# Range: 0.01 ~ 20.0
 	GlobalBulletSpeedModifier = 2.0
-	#Blocks that bullets can destroy when DestroyGlass is enabled, subject to DestroyBlockHardnessThreshold. Accepts block IDs and tags prefixed with #, e.g. minecraft:glass or #forge:glass.
-	DestroyBlocks = ["#forge:glass", "#forge:glass_panes"]
+	#Blocks that bullets can destroy when DestroyGlass is enabled, subject to DestroyBlockHardnessThreshold. Accepts block IDs and tags prefixed with #, e.g. minecraft:glass or #c:glass_blocks.
+	DestroyBlocks = ["#c:glass_blocks", "#c:glass_panes"]
 	#Maximum block hardness for direct bullet destruction. Blocks above this threshold or with negative hardness (unbreakable) are never destroyed, even if listed in DestroyBlocks. Default: 1.0; vanilla glass has hardness 0.3.
 	# Default: 1.0
 	# Range: 0.0 ~ 1.7976931348623157E308
@@ -62,6 +62,8 @@
 	EnableBulletDamageIgnoreList = false
 	#Entity type IDs protected from bullets and ammo explosions when EnableBulletDamageIgnoreList is enabled.
 	BulletDamageIgnoreList = ["minecraft:painting", "minecraft:item_frame", "minecraft:glow_item_frame"]
+	#Enable Sable / Create Aeronautics bullet collision, attached bullet holes and explosions. Disable when another addon handles this compatibility.
+	EnableSableCompat = true
 
 [other]
 	#Deprecated and ignored: use [gunpack].DefaultPackDebug in <game directory>/tacz/tacz-pre.toml.
@@ -80,3 +82,5 @@
 	# Default: 1000.0
 	# Range: 250.0 ~ 1.7976931348623157E308
 	ServerHitboxLatencyMaxSaveMs = 1000.0
+	#Hide warnings about gun packs that may need conversion for this Minecraft version.
+	HideGunPackCompatibilityWarning = false

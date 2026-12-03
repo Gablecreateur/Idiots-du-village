@@ -19,3 +19,4 @@ minecraft/.sable/
 minecraft/jei/
 minecraft/debug/
 minecraft/shaderpacks/
+*.pak

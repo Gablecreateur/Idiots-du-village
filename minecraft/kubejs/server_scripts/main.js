@@ -17,4 +17,7 @@ ServerEvents.recipes(event => {
 
   //Cut copper to copper blocks
   event.stonecutting('minecraft:copper_block', 'minecraft:cut_copper')
+
+  //Zinc bricks to zinc blocks
+  event.stonecutting('create:zinc_block', 'dndecor:zinc_bricks')
 })

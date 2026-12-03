@@ -53,8 +53,7 @@
     "chiseled_bookshelf": true
   },
   "kaleidoscope_world_liquor": {
-    "freezer": true,
-    "freezer_fluid": true
+    "freezer": true
   },
   "hostilenetworks": {
     "io_port_mode": true
@@ -74,6 +73,9 @@
   },
   "astralsorcery": {
     "lumen": true
+  },
+  "kaleidoscope_chinesefood": {
+    "pickle_jar": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -124,6 +126,9 @@
     "food_bite_block": true,
     "millstone": true,
     "enamel_basin": true
+  },
+  "cocktail_decor": {
+    "appearance": true
   },
   "supplementaries": {
     "hat_stand": true

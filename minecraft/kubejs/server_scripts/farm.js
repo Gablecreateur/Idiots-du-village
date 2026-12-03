@@ -1,4 +1,3 @@
-
 ServerEvents.recipes(event => {
 
   //Cobblestone
@@ -11,8 +10,11 @@ ServerEvents.recipes(event => {
   event.recipes.create.filling('aeronautics:levitite', [Fluid.of('aeronautics:levitite_blend'), 'minecraft:stone'])
   event.recipes.create.filling('aeronautics:pearlescent_levitite', [Fluid.of('aeronautics:levitite_blend'), Ingredient.of('#minecraft:soul_fire_base_blocks')])
 
+  //Flux Dust
+  event.recipes.create.compacting('fluxnetworks:flux_dust','minecraft:redstone').superheated()
+
   //Certus Quartz
-  event.recipes.create.mixing(['ae2:certus_quartz_crystal',CreateItem.of('ae2:certus_quartz_dust',0.5)],[Fluid.of('minecraft:water',1000),'ae2:certus_quartz_dust'])
+  event.recipes.create.mixing(['ae2:certus_quartz_crystal',CreateItem.of('ae2:certus_quartz_crystal',0.5)],[Fluid.of('minecraft:water',1000),'ae2:certus_quartz_dust'])
 
   //Netherrack
   event.recipes.create.haunting('minecraft:netherrack', 'minecraft:stone')
@@ -25,7 +27,18 @@ ServerEvents.recipes(event => {
   event.shapeless("minecraft:experience_bottle", ["minecraft:glass_bottle","3x minecraft:lapis_lazuli"])
 
   //Fluorite
-  event.recipes.create.haunting('minecraft:iron_ingot','mekanism:block_fluorite')
+  event.recipes.create.haunting('minecraft:iron_ingot', 'mekanism:block_fluorite')
+
+  //Sand
+  event.remove({id:'create:splashing/sand'})
+  event.recipes.create.splashing(
+  [
+    CreateItem.of('minecraft:emerald', 0.01),
+    CreateItem.of('born_in_chaos_v1:diamond_termite_shard', 0.1),
+    CreateItem.of('minecraft:redstone', 0.25),
+    CreateItem.of('minecraft:clay_ball',0.25)
+  ],
+    'minecraft:sand')
 
   //Limestone
   event.remove({id:'tfmg:crushing/limestone'})
@@ -62,6 +75,32 @@ ServerEvents.recipes(event => {
       )
       .transitionalItem('minecraft:stone') // Set the transitional item
       .loops(1) // Set the number of loops
+
+
+  //C4
+  event.recipes.smithing('lrtactical:throwable[custom_data={ThrowableId:"lrtactical:c4"}]','minecraft:tnt','minecraft:redstone','minecraft:quartz')
+
+  //Precision machinsm - 100% mechanism
+  event.recipes.create.sequenced_assembly(
+        // Outputs:
+        [
+          'create:precision_mechanism', // Main output, will appear in JEI as the result
+
+        ],
+        // Input:
+        'create:golden_sheet',
+        // Sequence:
+        [
+          // The transitional item set by `transitionalItem('create:incomplete_large_cogwheel')` is the item used during the intermediate stages of the assembly
+          // Like a normal recipe function, it's used as a sequence step in this array. Input and output have the transitional item
+          event.recipes.create.deploying('create:incomplete_precision_mechanism', ['create:incomplete_precision_mechanism', 'create:cogwheel',]),
+          event.recipes.create.deploying('create:incomplete_precision_mechanism', ['create:incomplete_precision_mechanism', 'create:large_cogwheel',]),
+          event.recipes.create.deploying('create:incomplete_precision_mechanism', ['create:incomplete_precision_mechanism', 'create:brass_nugget',])
+        ]
+      )
+      .transitionalItem('create:incomplete_precision_mechanism') // Set the transitional item
+      .loops(5) // Set the number of loops
+
 
   //Kaayu
   /*

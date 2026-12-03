@@ -1,0 +1,183 @@
+[general]
+	#Enable CBC damage to Security Craft blocks globally
+	enabled = true
+	#Global multiplier for explosive damage to SC blocks
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	explosionDamageMultiplier = 1.0
+	#Minimum explosion power to damage an SC block
+	# Default: 2.0
+	# Range: 0.1 ~ 20.0
+	minExplosionPower = 2.0
+	#Global multiplier for direct projectile hits (solid shot, AP, autocannon, shrapnel)
+	# Default: 1.5
+	# Range: 0.0 ~ 100.0
+	directHitMultiplier = 1.5
+	#Whether broken Security Craft blocks drop themselves as items (false by default for Rust-style PvP)
+	dropBlocksOnBreak = false
+	#Allow cannons to damage functional Security Craft blocks (keypads, scanners, keypad doors, etc.)
+	affectOwnableMachines = true
+	#Override SC block explosion resistance for CBC armor inspection (disable if using nuke mods)
+	overrideExplosionResistance = true
+
+[munition_multipliers]
+	#Damage multiplier for HE shells
+	# Default: 1.25
+	# Range: 0.0 ~ 50.0
+	heShellMultiplier = 1.25
+	#Damage multiplier for AP (Armor-Piercing) shells
+	# Default: 1.6
+	# Range: 0.0 ~ 50.0
+	apShellMultiplier = 1.6
+	#Damage multiplier for AP solid shots
+	# Default: 1.8
+	# Range: 0.0 ~ 50.0
+	apShotMultiplier = 1.8
+	#Damage multiplier for standard Solid Shots
+	# Default: 1.2
+	# Range: 0.0 ~ 50.0
+	solidShotMultiplier = 1.2
+	#Damage multiplier for Mortar Stones
+	# Default: 0.85
+	# Range: 0.0 ~ 50.0
+	mortarStoneMultiplier = 0.85
+	#Damage multiplier for Drop Mortar shells
+	# Default: 1.1
+	# Range: 0.0 ~ 50.0
+	dropMortarMultiplier = 1.1
+	#Damage multiplier for Autocannon rounds (AP, Flak, Machine Gun)
+	# Default: 0.25
+	# Range: 0.0 ~ 50.0
+	autocannonMultiplier = 0.25
+	#Damage multiplier for Grapeshot, Shrapnel, and Flak sub-projectiles
+	# Default: 0.3
+	# Range: 0.0 ~ 50.0
+	shrapnelMultiplier = 0.3
+
+[damage_decay]
+	#Cracks slowly heal over time
+	damageDecayEnabled = true
+	#Ticks a block must remain undamaged before automatic decay begins (20 = 1s, 1200 = 60s)
+	# Default: 1200
+	# Range: 0 ~ 72000
+	decayGracePeriodTicks = 1200
+	#Min ticks between crack reductions (20 = 1s, 600 = 30s)
+	# Default: 600
+	# Range: 20 ~ 72000
+	damageDecayIntervalMin = 600
+	#Max ticks between crack reductions (20 = 1s, 1200 = 60s)
+	# Default: 1200
+	# Range: 20 ~ 72000
+	damageDecayIntervalMax = 1200
+	#Fraction of max HP healed per decay tick (0.05 = 5%)
+	# Default: 0.05
+	# Range: 0.01 ~ 1.0
+	decayPercentPerStep = 0.05
+
+[repair]
+	#Allow players to manually repair damaged Security Craft blocks (Shift + Right-Click)
+	repairEnabled = true
+	#Only the Security Craft block owner (or Creative/OP) can repair a block
+	repairOwnerOnly = true
+	#HP restored per Shift + Right-Click repair action
+	# Default: 100.0
+	# Range: 1.0 ~ 100000.0
+	repairAmountPerClick = 100.0
+	#Cooldown in ticks between manual repairs per player (20 = 1s)
+	# Default: 10
+	# Range: 0 ~ 200
+	repairCooldownTicks = 10
+	#List of item IDs allowed to repair damaged SC blocks (e.g. create:wrench, minecraft:iron_ingot)
+	repairItems = ["create:wrench", "minecraft:iron_ingot"]
+	#Consume 1 item (or 1 durability if damageable) per repair action
+	consumeRepairItem = false
+
+[feedback]
+	#Show block HP and structural integrity HUD when wearing Create Engineer's Goggles
+	gogglesHudEnabled = true
+	#Spawn block crack and breach particles when SC blocks take cannon damage
+	impactParticlesEnabled = true
+	#Play impact and breach sound effects when SC blocks take cannon damage
+	impactSoundsEnabled = true
+
+[material_hp]
+	# Default: 50.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedGlassHp = 50.0
+	# Default: 75.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedPowderHp = 75.0
+	# Default: 200.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedWoodHp = 200.0
+	# Default: 500.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedStoneHp = 500.0
+	# Default: 500.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedCopperHp = 500.0
+	# Default: 100.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedWoolHp = 100.0
+	# Default: 1500.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedIronHp = 1500.0
+	# Default: 3000.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedSteelHp = 3000.0
+	# Default: 3000.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedDiamondHp = 3000.0
+	# Default: 2500.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedObsidianHp = 2500.0
+	# Default: 4000.0
+	# Range: 1.0 ~ 1000000.0
+	reinforcedNetheriteHp = 4000.0
+	# Default: 600.0
+	# Range: 1.0 ~ 1000000.0
+	fallbackHp = 600.0
+
+[material_resistance]
+	# Default: 2400.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedGlassResistance = 2400.0
+	# Default: 2400.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedPowderResistance = 2400.0
+	# Default: 3000.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedWoodResistance = 3000.0
+	# Default: 4500.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedStoneResistance = 4500.0
+	# Default: 4500.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedCopperResistance = 4500.0
+	# Default: 2400.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedWoolResistance = 2400.0
+	# Default: 6000.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedIronResistance = 6000.0
+	# Default: 8000.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedSteelResistance = 8000.0
+	# Default: 8000.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedDiamondResistance = 8000.0
+	# Default: 7500.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedObsidianResistance = 7500.0
+	# Default: 10000.0
+	# Range: 1.0 ~ 50000.0
+	reinforcedNetheriteResistance = 10000.0
+	# Default: 4500.0
+	# Range: 1.0 ~ 50000.0
+	fallbackResistance = 4500.0
+
+[overrides]
+	#Custom per-block HP overrides in format 'modid:block_id=hp' (e.g. 'securitycraft:reinforced_door=1200')
+	customBlockHp = []
+	#Block IDs that can NEVER be damaged by cannons (e.g. laser fields, fake fluids, block_pocket_manager)
+	blacklistedBlocks = ["securitycraft:laser", "securitycraft:inventory_scanner_field", "securitycraft:fake_water_block", "securitycraft:fake_lava_block"]

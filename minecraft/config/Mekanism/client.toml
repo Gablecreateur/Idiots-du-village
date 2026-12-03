@@ -172,16 +172,16 @@
 	#The last position the Side Config window was in when it was closed, and whether it was pinned.
 	[window.side_config]
 		#The x component of this window's last position.
-		x = 9
+		x = 35
 		#The y component of this window's last position.
-		y = 16
+		y = -48
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
 		pinned = false
 
 	#The last position the Transporter Config window was in when it was closed, and whether it was pinned.
 	[window.transporter_config]
 		#The x component of this window's last position.
-		x = 27
+		x = 28
 		#The y component of this window's last position.
 		y = 15
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
@@ -190,8 +190,8 @@
 	#The last position the Upgrade window was in when it was closed, and whether it was pinned.
 	[window.upgrade]
 		#The x component of this window's last position.
-		x = -11
+		x = 6
 		#The y component of this window's last position.
-		y = 15
+		y = -48
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
 		pinned = false
