@@ -1,6 +1,9 @@
 [
   {"version":1},
+  {"ingredient":{"id":"create:brass_sheet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:golden_sheet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:precision_mechanism"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:incomplete_precision_mechanism","components":"{\"create:sequenced_assembly\":{id:\"create:sequenced_assembly/precision_mechanism\",progress:0.13333334f,step:2}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"computercraft:redstone_relay"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:brass_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"ae2:network_tool"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -96,8 +99,5 @@
   {"ingredient":{"id":"advanced_ae:adv_pattern_provider"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"advanced_ae:adv_pattern_encoder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"ae2:interface"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:mechanical_saw"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:stripped_acacia_log"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:andesite_casing"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"create:brass_funnel"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"create:mechanical_saw"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

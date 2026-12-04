@@ -91,7 +91,7 @@ ServerEvents.recipes(event => {
 
         ],
         // Input:
-        'create:golden_sheet',
+        'create:brass_sheet',
         // Sequence:
         [
           // The transitional item set by `transitionalItem('create:incomplete_large_cogwheel')` is the item used during the intermediate stages of the assembly
