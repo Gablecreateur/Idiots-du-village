@@ -16,6 +16,9 @@ ServerEvents.recipes(event => {
   //Certus Quartz
   event.recipes.create.mixing(['ae2:certus_quartz_crystal',CreateItem.of('ae2:certus_quartz_crystal',0.5)],[Fluid.of('minecraft:water',1000),'ae2:certus_quartz_dust'])
 
+  //Bio-Diesel
+  event.recipes.create.mixing(Fluid.of('tfmg:diesel',750),[Fluid.of('createaddition:bioethanol',1000),Ingredient.of('#minecraft:coals'),'minecraft:bone_meal']).heated()
+
   //Netherrack
   event.recipes.create.haunting('minecraft:netherrack', 'minecraft:stone')
 

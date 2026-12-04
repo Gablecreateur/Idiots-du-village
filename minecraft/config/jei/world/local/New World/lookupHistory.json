@@ -1,5 +1,8 @@
 [
   {"version":1},
+  {"ingredient":{"id":"tfmg:diesel"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:water"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createaddition:bioethanol"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"lrtactical:throwable","components":"{\"minecraft:custom_data\":{ThrowableId:\"lrtactical:c4\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:smithing_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:tnt"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -96,7 +99,5 @@
   {"ingredient":{"id":"sophisticatedcore:xp_still"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"sophisticatedcore:xp_bucket"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"farm_and_charm:tomato"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"farmersdelight:tomato"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"kaleidoscope_cookery:tomato"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"farmersdelight:kelp_roll"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"farmersdelight:tomato"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
